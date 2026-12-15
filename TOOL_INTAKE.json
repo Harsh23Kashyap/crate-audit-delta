@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/PLSysSec/cargo-scan",
+  "tag": "v0.3.0",
+  "annotated_tag_object": "27f08274f16fb73288f163d0bb5e3f406247da4f",
+  "commit": "4331fd0cb3f6dc267f376630e19039e332f6a343",
+  "commit_date": "2026-10-29",
+  "license": "MIT",
+  "clone_warning": "Annotated tag object is not a commit; clone completed and resolved HEAD verified separately.",
+  "build_executed": false,
+  "crate_scan_executed": false,
+  "toolchain_file": "Componentsrustfmt/clippy, no explicit channel; runtime version still to pin."
+}
