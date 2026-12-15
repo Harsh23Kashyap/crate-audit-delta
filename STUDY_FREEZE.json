@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-15T20:18:34.964775+00:00",
+  "study_scans_attempted": 0,
+  "protocol": "PROTOCOL.md",
+  "files": {
+    "PROTOCOL.md": "90737070004c010cc2a02eff40b64466157a489c72bcb354425f6eaa79667581",
+    "RUNTIME_INPUT_FREEZE.json": "f68edff64edb77411d3c3958fda10b59af80cdb7de8fe25433daec248717d586",
+    "sources/version-pair-intake.json": "6e54f29b754c282a85645a20d7aee9908fe4a9e884924303d401e22e290645cf",
+    "sources/crate-acquisition.json": "9e608474af4254630cc74e97cec7ffd48e982c1779752f72e36179873d714630",
+    "sources/authored-input-hashes.json": "3d017eaafa24c5f50e1cbc77042d74f39bc84dc0083cd4dc29e1645bf215ef16",
+    "scripts/acquire_inputs.py": "23849a5ae3b05dcf7a442b77dddda894389c1a3ff3e7bf8221a8d52837c2ebef",
+    "scripts/build_preflight.sh": "5921889a7957eb58f14e9aadd1e7c4ddae33a7797cae6e6bc7a5c16dab22b00b",
+    "scripts/check_planner.py": "d7296ec2b891c76ab46f9db3b06e731cd32917855b202a522bedfcdd204e147b",
+    "scripts/check_review_queue.py": "a47941cf24c836fad9811f598dd3eff7a93b42a6277c37b123eac97f2ea17c1d",
+    "scripts/make_diagnostics.py": "1be4a2e2ce8fcdf6d88454b0c08635da958a593defa351ef2a489b8fd379174f",
+    "scripts/plan_review.py": "1902cc6fe145bbbcdb2b7fdb76ee5a99d4aed0228447f3690b039eed8e6ba588",
+    "scripts/research_export.rs": "2f6226a611b45755a6df0271fe096df5ad42bdf3dac66a68a85a283aa3d1e1cc",
+    "scripts/run_study.sh": "53402bcbd0252fce1a3eac2bd97bb1c263ca3877eb678d3baf6736bc7bfdebe4"
+  }
+}

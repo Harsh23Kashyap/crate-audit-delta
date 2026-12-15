@@ -1,0 +1,59 @@
+name: Frozen version review study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire exact public source
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/crate-audit-build/output"
+          git init "$RUNNER_TEMP/crate-audit-build/upstream"
+          git -C "$RUNNER_TEMP/crate-audit-build/upstream" fetch --depth 1 https://github.com/PLSysSec/cargo-scan.git 4331fd0cb3f6dc267f376630e19039e332f6a343
+          git -C "$RUNNER_TEMP/crate-audit-build/upstream" checkout --detach FETCH_HEAD
+          cp scripts/run_study.sh "$RUNNER_TEMP/crate-audit-build/build_preflight.sh"
+          cp scripts/research_export.rs "$RUNNER_TEMP/crate-audit-build/research_export.rs"
+      - name: Verify prospective freeze and acquire fixed inputs
+        run: |
+          python3 - <<'PYCODE'
+          import hashlib,json
+          from pathlib import Path
+          for name,sha in json.loads(Path('STUDY_FREEZE.json').read_text())['files'].items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest()==sha,name
+          PYCODE
+          python3 scripts/acquire_inputs.py "$RUNNER_TEMP/crate-audit-build/inputs"
+          cp PROTOCOL.md STUDY_FREEZE.json "$RUNNER_TEMP/crate-audit-build/output/"
+          cp "$RUNNER_TEMP/crate-audit-build/input-acquisition.json" "$RUNNER_TEMP/crate-audit-build/output/"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ${{ runner.temp }}/crate-audit-build/cargo-home
+            ${{ runner.temp }}/crate-audit-build/upstream/target
+          key: cargo-scan-v030-4331fd0-rust198-debuginfo0-j2
+      - name: Pull immutable compiler image
+        run: docker pull rust@sha256:4e4a7e7939c17991ab35f2b8c2e67593980f771d28f6b1254b1850f860fd0c7f
+      - name: Build only public tool source in restricted container
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo chown -R 0:0 "$RUNNER_TEMP/crate-audit-build"
+          set +e
+          docker run --rm --cap-drop ALL --security-opt no-new-privileges --cpus 2 --memory 6g --mount "type=bind,source=$RUNNER_TEMP/crate-audit-build,target=/work" rust@sha256:4e4a7e7939c17991ab35f2b8c2e67593980f771d28f6b1254b1850f860fd0c7f bash /work/build_preflight.sh > "$RUNNER_TEMP/crate-audit-first-build.log" 2>&1
+          build_exit=$?
+          set -e
+          sudo chown -R "$(id -u):$(id -g)" "$RUNNER_TEMP/crate-audit-build"
+          cp "$RUNNER_TEMP/crate-audit-first-build.log" "$RUNNER_TEMP/crate-audit-build/output/build.log"
+          printf '%s\n' "$build_exit" > "$RUNNER_TEMP/crate-audit-build/output/build-exit.txt"
+          exit "$build_exit"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: crate-audit-study-first
+          path: ${{ runner.temp }}/crate-audit-build/output/
+          if-no-files-found: error

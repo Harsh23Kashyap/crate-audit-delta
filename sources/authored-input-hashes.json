@@ -1,0 +1,59 @@
+[
+  {
+    "id": "base",
+    "files": {
+      "Cargo.toml": "ce34f7290eb3bd78ec6629178722e8c439eb6560a2e55b080fbd5c710e5ac933",
+      "src/lib.rs": "fac2f7f378678b8af6d2a6682d09c03138dabca78e6f597a84f3f3ee9e60998b"
+    }
+  },
+  {
+    "id": "leaf_body",
+    "files": {
+      "Cargo.toml": "ce34f7290eb3bd78ec6629178722e8c439eb6560a2e55b080fbd5c710e5ac933",
+      "src/lib.rs": "97f03e4c9a5b6b034b095621b0b9f76e6093ef95cc43957bc1c12c68e82b7e6d"
+    }
+  },
+  {
+    "id": "ordinary_body",
+    "files": {
+      "Cargo.toml": "ce34f7290eb3bd78ec6629178722e8c439eb6560a2e55b080fbd5c710e5ac933",
+      "src/lib.rs": "c918b5cec18a3f97ce26e0221300d6e541defad04eb1b4dedbe315293e8eb77e"
+    }
+  },
+  {
+    "id": "removed_edge",
+    "files": {
+      "Cargo.toml": "ce34f7290eb3bd78ec6629178722e8c439eb6560a2e55b080fbd5c710e5ac933",
+      "src/lib.rs": "3d51d3e33aa97dbb606daa34cf2d10c57af9940a25522a40626478b40a4e2527"
+    }
+  },
+  {
+    "id": "new_edge",
+    "files": {
+      "Cargo.toml": "ce34f7290eb3bd78ec6629178722e8c439eb6560a2e55b080fbd5c710e5ac933",
+      "src/lib.rs": "ec2c4c9eaafb6138cbc06e774ca07d0acc7319faae97e3d1d5d4be1655be8008"
+    }
+  },
+  {
+    "id": "global_context",
+    "files": {
+      "Cargo.toml": "ce34f7290eb3bd78ec6629178722e8c439eb6560a2e55b080fbd5c710e5ac933",
+      "src/lib.rs": "69e3ad476d45c771818262a50775e2c9960b6bb234a73b890b00171c8a8c7ad5"
+    }
+  },
+  {
+    "id": "manifest_context",
+    "files": {
+      "Cargo.toml": "afa5cbe6eea0ec410002f2066ec0216ca8c965dd1c4245699711a26b8d9818a1",
+      "src/lib.rs": "fac2f7f378678b8af6d2a6682d09c03138dabca78e6f597a84f3f3ee9e60998b"
+    }
+  },
+  {
+    "id": "build_context",
+    "files": {
+      "Cargo.toml": "ce34f7290eb3bd78ec6629178722e8c439eb6560a2e55b080fbd5c710e5ac933",
+      "build.rs": "536e506bb90914c243a12b397b9a998f85ae2cbd9ba02dfd03a9e155ca5ca0f4",
+      "src/lib.rs": "fac2f7f378678b8af6d2a6682d09c03138dabca78e6f597a84f3f3ee9e60998b"
+    }
+  }
+]
