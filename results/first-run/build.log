@@ -1,0 +1,19 @@
+info: downloading component rust-src
+   Compiling cargo-scan v0.3.0 (/work/upstream)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.17s
+Finished attempt: authored-base
+Finished attempt: authored-build_context
+Finished attempt: authored-global_context
+Finished attempt: authored-leaf_body
+Finished attempt: authored-manifest_context
+Finished attempt: authored-new_edge
+Finished attempt: authored-ordinary_body
+Finished attempt: authored-removed_edge
+Finished attempt: crc32fast-1.4.2
+Finished attempt: crc32fast-1.5.0
+Finished attempt: fastrand-2.2.0
+Finished attempt: fastrand-2.3.0
+Finished attempt: memmap2-0.9.5
+Finished attempt: memmap2-0.9.8
+Finished attempt: tempfile-3.19.1
+Finished attempt: tempfile-3.20.0

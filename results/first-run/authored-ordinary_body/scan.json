@@ -1,0 +1,227 @@
+{
+  "build_script_sha256": null,
+  "cargo_manifest_toml": "[package]\nname=\"delta_fixture\"\nversion=\"0.1.0\"\nedition=\"2021\"\n",
+  "edges": [
+    {
+      "callee": "delta_fixture::middle",
+      "caller": "delta_fixture::root",
+      "location": {
+        "end_col": 36,
+        "end_line": 1,
+        "file": "src/lib.rs",
+        "start_col": 30,
+        "start_line": 1
+      }
+    },
+    {
+      "callee": "delta_fixture::leaf",
+      "caller": "delta_fixture::middle",
+      "location": {
+        "end_col": 36,
+        "end_line": 2,
+        "file": "src/lib.rs",
+        "start_col": 32,
+        "start_line": 2
+      }
+    },
+    {
+      "callee": "core::ptr::read",
+      "caller": "delta_fixture::leaf",
+      "location": {
+        "end_col": 53,
+        "end_line": 3,
+        "file": "src/lib.rs",
+        "start_col": 39,
+        "start_line": 3
+      }
+    },
+    {
+      "callee": "core::num::wrapping_add",
+      "caller": "delta_fixture::ordinary",
+      "location": {
+        "end_col": 47,
+        "end_line": 4,
+        "file": "src/lib.rs",
+        "start_col": 35,
+        "start_line": 4
+      }
+    },
+    {
+      "callee": "delta_fixture::ordinary",
+      "caller": "delta_fixture::separate",
+      "location": {
+        "end_col": 41,
+        "end_line": 5,
+        "file": "src/lib.rs",
+        "start_col": 33,
+        "start_line": 5
+      }
+    }
+  ],
+  "effects": [
+    {
+      "callee": "core::ptr::read",
+      "caller": "delta_fixture::leaf",
+      "effect": {
+        "UnsafeCall": "core::ptr::read"
+      },
+      "location": {
+        "end_col": 53,
+        "end_line": 3,
+        "file": "src/lib.rs",
+        "start_col": 39,
+        "start_line": 3
+      }
+    }
+  ],
+  "expand_macros": false,
+  "files": {
+    "src/lib.rs": {
+      "bytes": 245,
+      "context_tokens_sha256": "35b83290858c8d5e60e12c19b033a425835c44d2a3200740547318437165172e",
+      "parsed": true,
+      "sha256": "c918b5cec18a3f97ce26e0221300d6e541defad04eb1b4dedbe315293e8eb77e"
+    }
+  },
+  "functions": {
+    "delta_fixture::leaf": {
+      "full_item": {
+        "kind": "free",
+        "tokens_sha256": "cafb6346c33a8b9e392cb4c97889314a9582df6bda50352c9f130891dba0a167"
+      },
+      "loc": 1,
+      "public": true,
+      "signature_location": {
+        "end_col": 27,
+        "end_line": 3,
+        "file": "src/lib.rs",
+        "start_col": 4,
+        "start_line": 3
+      }
+    },
+    "delta_fixture::middle": {
+      "full_item": {
+        "kind": "free",
+        "tokens_sha256": "37a3e4af003cfffc598b741c2090c3b1d8dbe3c8c974c7eb293b305222fd0e30"
+      },
+      "loc": 1,
+      "public": true,
+      "signature_location": {
+        "end_col": 29,
+        "end_line": 2,
+        "file": "src/lib.rs",
+        "start_col": 4,
+        "start_line": 2
+      }
+    },
+    "delta_fixture::ordinary": {
+      "full_item": {
+        "kind": "free",
+        "tokens_sha256": "f047e2e6b2e6be75031588e2859d52fc3d387e4a192df0311aa0038f234058bf"
+      },
+      "loc": 1,
+      "public": true,
+      "signature_location": {
+        "end_col": 30,
+        "end_line": 4,
+        "file": "src/lib.rs",
+        "start_col": 4,
+        "start_line": 4
+      }
+    },
+    "delta_fixture::root": {
+      "full_item": {
+        "kind": "free",
+        "tokens_sha256": "16bc6285f7f0a7afd48c8f23f4b2f5aba83c316027aa5301d49638cbdeaf94bd"
+      },
+      "loc": 1,
+      "public": true,
+      "signature_location": {
+        "end_col": 27,
+        "end_line": 1,
+        "file": "src/lib.rs",
+        "start_col": 4,
+        "start_line": 1
+      }
+    },
+    "delta_fixture::separate": {
+      "full_item": {
+        "kind": "free",
+        "tokens_sha256": "9a02430f10f5833264abac4e31d8061459521827b28d7e1f93b0339332b71c7f"
+      },
+      "loc": 1,
+      "public": true,
+      "signature_location": {
+        "end_col": 30,
+        "end_line": 5,
+        "file": "src/lib.rs",
+        "start_col": 4,
+        "start_line": 5
+      }
+    }
+  },
+  "public_effects": {
+    "delta_fixture::leaf": [
+      {
+        "call_loc": {
+          "dir": "/work/inputs/authored-ordinary_body/src",
+          "end_col": 53,
+          "end_line": 3,
+          "file": "lib.rs",
+          "start_col": 39,
+          "start_line": 3
+        },
+        "callee": "core::ptr::read",
+        "caller": "delta_fixture::leaf",
+        "eff_type": {
+          "UnsafeCall": "core::ptr::read"
+        }
+      }
+    ],
+    "delta_fixture::middle": [
+      {
+        "call_loc": {
+          "dir": "/work/inputs/authored-ordinary_body/src",
+          "end_col": 53,
+          "end_line": 3,
+          "file": "lib.rs",
+          "start_col": 39,
+          "start_line": 3
+        },
+        "callee": "core::ptr::read",
+        "caller": "delta_fixture::leaf",
+        "eff_type": {
+          "UnsafeCall": "core::ptr::read"
+        }
+      }
+    ],
+    "delta_fixture::root": [
+      {
+        "call_loc": {
+          "dir": "/work/inputs/authored-ordinary_body/src",
+          "end_col": 53,
+          "end_line": 3,
+          "file": "lib.rs",
+          "start_col": 39,
+          "start_line": 3
+        },
+        "callee": "core::ptr::read",
+        "caller": "delta_fixture::leaf",
+        "eff_type": {
+          "UnsafeCall": "core::ptr::read"
+        }
+      }
+    ]
+  },
+  "quick_mode": false,
+  "scan_completeness": "requires retained log review; successful return alone insufficient",
+  "schema": 1,
+  "skipped": {
+    "calls": 0,
+    "conditional": 0,
+    "function_pointers": 0,
+    "macros": 0,
+    "other": 0
+  },
+  "tool_revision": "4331fd0cb3f6dc267f376630e19039e332f6a343"
+}

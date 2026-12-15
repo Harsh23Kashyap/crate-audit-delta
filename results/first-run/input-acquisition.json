@@ -1,0 +1,42 @@
+[
+  {
+    "id": "crc32fast-1.4.2",
+    "registry_sha256": "a97769d94ddab943e4510d138150169a2758b5ef3eb191a9ee688de3e23ef7b3",
+    "bytes": 38491
+  },
+  {
+    "id": "crc32fast-1.5.0",
+    "registry_sha256": "9481c1c90cbf2ac953f07c8d4a58aa3945c425b7185c9154d67a65e4230da511",
+    "bytes": 40723
+  },
+  {
+    "id": "memmap2-0.9.5",
+    "registry_sha256": "fd3f7eed9d3848f8b98834af67102b720745c4ec028fcd0aa0239277e7de374f",
+    "bytes": 33280
+  },
+  {
+    "id": "memmap2-0.9.8",
+    "registry_sha256": "843a98750cd611cc2965a8213b53b43e715f13c37a9e096c6408e69990961db7",
+    "bytes": 34478
+  },
+  {
+    "id": "tempfile-3.19.1",
+    "registry_sha256": "7437ac7763b9b123ccf33c338a5cc1bac6f69b45a136c19bdd8a65e3916435bf",
+    "bytes": 39634
+  },
+  {
+    "id": "tempfile-3.20.0",
+    "registry_sha256": "e8a64e3985349f2441a1a9ef0b853f869006c3855f2cda6862a94d26ebb9d6a1",
+    "bytes": 42306
+  },
+  {
+    "id": "fastrand-2.2.0",
+    "registry_sha256": "486f806e73c5707928240ddc295403b1b93c96a02038563881c4a2fd84b81ac4",
+    "bytes": 15031
+  },
+  {
+    "id": "fastrand-2.3.0",
+    "registry_sha256": "37909eebbb50d72f9059c3b6d82c0463f2ff062c9e95845c43a6c9c0355411be",
+    "bytes": 15076
+  }
+]
